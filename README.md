@@ -1,11 +1,13 @@
 # Tianle Zi (Jason)
 
-I am an undergraduate at Glasgow College, University of Electronic Science and Technology of China (UESTC). I currently conduct research with GeWu-Lab at Renmin University of China and THUML at Tsinghua University.
+I study communication engineering at Glasgow College, a joint school of the University of Electronic Science and Technology of China (UESTC) and the University of Glasgow. My research interests center on how models use multimodal and spatiotemporal information to understand and reason about dynamic environments.
+
+[OpenReview](https://openreview.net/profile?id=~Tianle_Zi1) · [ORCID](https://orcid.org/0009-0006-1908-8550)
 
 ## Current Research
 
-- [GeWu-Lab](https://gewu-lab.github.io/), Gaoling School of Artificial Intelligence, Renmin University of China — audio-visual intelligence and spatial audio-visual understanding.
-- [THUML](https://github.com/thuml), Machine Learning Group, School of Software, Tsinghua University — world models, multimodal understanding, and visual reasoning.
+- **[GeWu-Lab](https://gewu-lab.github.io/), Renmin University of China.** I conduct mentored undergraduate research on audio-visual intelligence and spatial audio-visual understanding.
+- **[THUML](https://github.com/thuml), Tsinghua University.** I collaborate on world models, multimodal understanding, and visual reasoning.
 
 ## Research Interests
 
@@ -18,12 +20,12 @@ I am an undergraduate at Glasgow College, University of Electronic Science and T
 
 **[MerryQuery RAG Support Checker](https://github.com/1JasonZ516/merryquery-rag-support-checker)**
 
-NC State GEARS summer research on retrieved-evidence auditing, including a deterministic checker, controlled synthetic evaluation, and instructor-facing Query Traces validated in local development.
+During NC State's 2026 GEARS program, I built a deterministic checker for retrieved evidence in educational RAG, evaluated it on a controlled synthetic suite, and validated instructor-facing Query Traces in a local development environment.
 
 **[Industry Risk & Portfolio Optimization](https://github.com/1JasonZ516/industry-risk-decomposition-portfolio-optimization)**
 
-A Linear Algebra course project exploring covariance structure, PCA, and constrained quadratic optimization, with out-of-sample and rolling-window evaluation.
+A group project for a linear algebra course on covariance structure, PCA, and long-only minimum-variance optimization, with held-out and rolling-window evaluations.
 
-**[Physics Lab Report Skill](https://github.com/ydh0411/physics-lab-report-skill)**
+## Other Contributions
 
-A collaborative course tool for preparing university physics lab reports. I contributed to the workflow design, including how students provide inputs and how the tool handles missing materials.
+**[Physics Lab Report Skill](https://github.com/ydh0411/physics-lab-report-skill).** I contributed to workflow design and user requirements, including first-time setup, experiment title indexing, and handling missing materials. See [Issue #1](https://github.com/ydh0411/physics-lab-report-skill/issues/1).
