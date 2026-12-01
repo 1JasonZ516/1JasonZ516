@@ -1,24 +1,20 @@
 # Tianle Zi (Jason)
 
-I'm a second-year undergraduate at Glasgow College, University of Electronic Science and Technology of China (UESTC). I'm interested in how models combine visual, audio, and temporal evidence to understand and predict events.
+I am an undergraduate at Glasgow College, University of Electronic Science and Technology of China (UESTC), interested in how models integrate visual, audio, and temporal information to understand and predict events.
 
-## Research interests
+## Research Interests
 
 - Multimodal Foundation Models
 - Audio-Visual Intelligence
 - World Models
 - Spatiotemporal Reasoning
 
-## Selected projects
+## Selected Projects
 
-### [MerryQuery RAG Support Checker](https://github.com/1JasonZ516/merryquery-rag-support-checker)
+**[MerryQuery RAG Support Checker](https://github.com/1JasonZ516/merryquery-rag-support-checker)**
 
-NC State GEARS summer research on evidence auditing for educational RAG. My contribution includes a deterministic checker, a frozen synthetic evaluation, and instructor-facing per-turn Query Traces validated in local development.
+NC State GEARS summer research on retrieved-evidence auditing, including a deterministic checker, controlled synthetic evaluation, and instructor-facing Query Traces validated in local development.
 
-### [Principal Component Risk Decomposition & Portfolio Optimization](https://github.com/1JasonZ516/industry-risk-decomposition-portfolio-optimization)
+**[Industry Risk & Portfolio Optimization](https://github.com/1JasonZ516/industry-risk-decomposition-portfolio-optimization)**
 
-A Linear Algebra course project using covariance, PCA, and constrained quadratic optimization on industry returns. The study evaluates minimum-variance portfolios on held-out months and with rolling covariance estimates.
-
-## Tools
-
-Python · PyTorch · Git · MATLAB
+A Linear Algebra course project exploring covariance structure, PCA, and constrained quadratic optimization, with out-of-sample and rolling-window evaluation.
