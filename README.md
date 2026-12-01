@@ -18,6 +18,10 @@ I study communication engineering at Glasgow College, a joint school of the Univ
 
 ## Selected Projects
 
+**[SIMO Radar Identifiability](https://github.com/1JasonZ516/simo-radar-identifiability)**
+
+Open-source scientific software for near-field SIMO radar calibration, ranging, and imaging. It includes analyses of range identifiability and held-response fidelity, with reproducible synthetic examples, numerical certificates, and automated CPU tests.
+
 **[MerryQuery RAG Support Checker](https://github.com/1JasonZ516/merryquery-rag-support-checker)**
 
 During NC State's 2026 GEARS program, I built a deterministic checker for retrieved evidence in educational RAG, evaluated it on a controlled synthetic suite, and validated instructor-facing Query Traces in a local development environment.
