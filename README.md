@@ -2,7 +2,7 @@
 
 I study communication engineering at Glasgow College, a joint school of the University of Electronic Science and Technology of China (UESTC) and the University of Glasgow. My research interests center on how models use multimodal and spatiotemporal information to understand and reason about dynamic environments.
 
-[OpenReview](https://openreview.net/profile?id=~Tianle_Zi1) · [ORCID](https://orcid.org/0009-0006-1908-8550)
+[OpenReview](https://openreview.net/profile?id=~Tianle_Zi1) · [ORCID](https://orcid.org/0009-0006-1908-8550) · [LinkedIn](https://www.linkedin.com/in/tianle-zi-ba104242a/)
 
 ## Current Research
 
